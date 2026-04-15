@@ -1,0 +1,11 @@
+{
+  "/api/quote/route": "app/api/quote/route.js",
+  "/ai/page": "app/ai/page.js",
+  "/sentiment/page": "app/sentiment/page.js",
+  "/api/crypto/route": "app/api/crypto/route.js",
+  "/polymarket/page": "app/polymarket/page.js",
+  "/memecoins/page": "app/memecoins/page.js",
+  "/api/memecoins/route": "app/api/memecoins/route.js",
+  "/charts/page": "app/charts/page.js",
+  "/api/polymarket/route": "app/api/polymarket/route.js"
+}

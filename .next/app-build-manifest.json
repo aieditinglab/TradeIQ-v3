@@ -1,0 +1,51 @@
+{
+  "pages": {
+    "/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/vendors-_app-pages-browser_node_modules_lucide-react_dist_esm_createLucideIcon_js-_app-pages--f40b9f.js",
+      "static/chunks/vendors-_app-pages-browser_node_modules_lucide-react_dist_esm_icons_bar-chart-2_js-_app-pages-2099d4.js",
+      "static/chunks/app/page.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/vendors-_app-pages-browser_node_modules_lucide-react_dist_esm_createLucideIcon_js-_app-pages--f40b9f.js",
+      "static/chunks/vendors-_app-pages-browser_node_modules_lucide-react_dist_esm_icons_bar-chart-2_js-_app-pages-2099d4.js",
+      "static/css/app/layout.css",
+      "static/chunks/app/layout.js"
+    ],
+    "/ai/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/vendors-_app-pages-browser_node_modules_lucide-react_dist_esm_createLucideIcon_js-_app-pages--f40b9f.js",
+      "static/chunks/app/ai/page.js"
+    ],
+    "/sentiment/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/vendors-_app-pages-browser_node_modules_lucide-react_dist_esm_createLucideIcon_js-_app-pages--f40b9f.js",
+      "static/chunks/app/sentiment/page.js"
+    ],
+    "/polymarket/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/vendors-_app-pages-browser_node_modules_lucide-react_dist_esm_createLucideIcon_js-_app-pages--f40b9f.js",
+      "static/chunks/app/polymarket/page.js"
+    ],
+    "/memecoins/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/vendors-_app-pages-browser_node_modules_lucide-react_dist_esm_createLucideIcon_js-_app-pages--f40b9f.js",
+      "static/chunks/app/memecoins/page.js"
+    ],
+    "/charts/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/vendors-_app-pages-browser_node_modules_lucide-react_dist_esm_createLucideIcon_js-_app-pages--f40b9f.js",
+      "static/chunks/vendors-_app-pages-browser_node_modules_lucide-react_dist_esm_icons_bar-chart-2_js-_app-pages-2099d4.js",
+      "static/chunks/vendors-_app-pages-browser_node_modules_lucide-react_dist_esm_icons_refresh-cw_js-_app-pages--d98082.js",
+      "static/chunks/app/charts/page.js"
+    ]
+  }
+}
